@@ -1,9 +1,9 @@
 # VisionGuard: AI-Powered Driver Monitoring System
 ### BYOP Capstone Project Report
 
-**Date**: March 29, 2026  
-**Author**: Hardik  
-**Repo**: [https://github.com/hardik0903/CV_proj.git](https://github.com/hardik0903/CV_proj.git)
+**Date**: 31 MARCH, 2026  
+**Author**: KHUSHI PATEL
+**Repo**: https://github.com/khushiepatell/VisionGuard-AI-Powered-Driver-Monitoring-System.git
 
 ---
 
