@@ -21,8 +21,7 @@
 
 1. **Clone the Repository**
    ```bash
-   git clone https://github.com/hardik0903/CV_proj.git
-   cd CV_proj
+   https://github.com/khushiepatell/VisionGuard-AI-Powered-Driver-Monitoring-System.git
    ```
 
 2. **Install Dependencies**
